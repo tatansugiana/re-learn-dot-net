@@ -11,4 +11,5 @@ All learning artifacts, module guides, deep-dives, and any requested documentati
 | Document | Description | Status |
 | --- | --- | --- |
 | [00-learning-roadmap.md](./00-learning-roadmap.md) | Codebase snapshot, 6-module .NET 10 re-learning roadmap, key repo quirks, and starting options | Ready |
+| [00b-linkedin-learning-resources.md](./00b-linkedin-learning-resources.md) | Curated LinkedIn Learning courses (`u=387216868`) mapped to Modules 1–6, priority watch order, and gaps | Ready |
 | [01-module-1-modern-csharp.md](./01-module-1-modern-csharp.md) | Module 1: Java/Go/2015 C# → .NET 10 cheat sheet, PaymentHub file mapping, and 4 TDD exercises | Active |
