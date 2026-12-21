@@ -1,0 +1,11 @@
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\bin\Debug\net10.0\Module01.ModernCSharp.deps.json
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\bin\Debug\net10.0\Module01.ModernCSharp.dll
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\bin\Debug\net10.0\Module01.ModernCSharp.pdb
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\obj\Debug\net10.0\Module01.ModernCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\obj\Debug\net10.0\Module01.ModernCSharp.AssemblyInfoInputs.cache
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\obj\Debug\net10.0\Module01.ModernCSharp.AssemblyInfo.cs
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\obj\Debug\net10.0\Module01.ModernCSharp.csproj.CoreCompileInputs.cache
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\obj\Debug\net10.0\Module01.ModernCSharp.dll
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\obj\Debug\net10.0\refint\Module01.ModernCSharp.dll
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\obj\Debug\net10.0\Module01.ModernCSharp.pdb
+C:\Users\tatan.sugiana\eureka\re-learn-dot-net\src\Module01.ModernCSharp\obj\Debug\net10.0\ref\Module01.ModernCSharp.dll

@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Module01.ModernCSharp/Module01.ModernCSharp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Module01.ModernCSharp.Tests/Module01.ModernCSharp.Tests.csproj" />
+  </Folder>
+</Solution>

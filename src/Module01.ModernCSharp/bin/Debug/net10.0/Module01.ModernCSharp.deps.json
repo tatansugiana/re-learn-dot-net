@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Module01.ModernCSharp/1.0.0": {
+        "runtime": {
+          "Module01.ModernCSharp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Module01.ModernCSharp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
